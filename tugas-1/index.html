@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binary Gambit Chess Competition Registration</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="site-header">
+        <span class="header-logo-emoji">♔</span>
+        <h1>Binary Gambit Chess Competition</h1>
+        <p class="tagline">Uji keahlian caturmu disini!</p>
+        <button id="dark-mode-toggle" class="btn-toggle"> Dark Mode</button>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>About the Competition</h2>
+            <p>
+                Pada kompetisi catur Binary Gambit, para peserta akan diuji kemampuan berpikir strategis dan taktis mereka dalam permainan catur. 
+                Kompetisi ini terbuka untuk semua tingkat keahlian, mulai dari pemula hingga master. Peserta akan bersaing dalam beberapa babak dengan format Swiss, 
+                di mana mereka akan menghadapi lawan yang memiliki skor serupa.
+                Pemenang akan ditentukan berdasarkan jumlah kemenangan dan tiebreaker jika diperlukan.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Rules</h2>
+            <ul>
+                <li>Sistem Swiss: 5 atau 7 babak (tergantung jumlah peserta)</li>
+                <li>Time Control: 10 menit</li>
+                <li>Platform: Catur fisik (Offline)</li>
+                <li>Fair Play: Dilarang keras menggunakan engine atau bantuan pihak ketiga</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Event Registration</h2>
+            <form id="registration-form" class="form">
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <input id="name" type="text" placeholder="Enter your name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="Enter your email" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="level">Elo Level</label>
+                    <select id="level">
+                        <option value="Beginner">Beginner (ELO 800-1200)</option>
+                        <option value="Intermediate">Intermediate (ELO 1200-1600)</option>
+                        <option value="Advanced">Advanced (ELO 1600-2000)</option>
+                        <option value="Expert">Expert (ELO 2000+)</option>
+                    </select>
+                </div>
+
+                <div class="form-group form-group-inline">
+                    <label for="join-wa">
+                        <input id="join-wa" type="checkbox" />
+                        Join WhatsApp group
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-primary">Register</button>
+
+                <p id="error-message" class="message error"></p>
+                <p id="success-message" class="message success"></p>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Peserta Terdaftar</h2>
+            <ul id="participants-list" class="participants-list">
+                </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Built for Binary Gambit</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
